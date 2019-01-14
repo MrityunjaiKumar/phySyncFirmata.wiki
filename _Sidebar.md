@@ -1,5 +1,5 @@
 ***
 Jupyter
 
-* [Install]
-* [Jupyter Example]
+* [Install]()
+* [Jupyter Example]()
