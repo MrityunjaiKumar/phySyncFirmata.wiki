@@ -8,8 +8,7 @@ git clone https://github.com/cedt/PhySyncBridge.git
 
 
 Only First time <pre>
-virtualenv PhySyncEnv
-
+go to the folder
 source PhySyncEnv/bin/activate
 
 
