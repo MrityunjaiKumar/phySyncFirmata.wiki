@@ -17,13 +17,10 @@ pip install ipykernel
 
 python -m ipykernel install --user --name=PhySyncEnv
 </pre>
-There after 
+Returning user
 <pre>
 source PhySyncEnv/bin/activate
 
 </pre>
 
 
-TO install the library explicitely use use this command
-
- <pre> pip install phySyncFirmata</pre>
