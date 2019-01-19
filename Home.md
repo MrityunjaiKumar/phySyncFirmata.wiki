@@ -8,7 +8,7 @@ git clone https://github.com/cedt/PhySyncBridge.git
 
 
 First time user, go to the folder and initiate following command<pre>
-
+pip install virtualenv
 source PhySyncEnv/bin/activate
 
 
@@ -23,4 +23,8 @@ source PhySyncEnv/bin/activate
 
 </pre>
 
+# To run jupyter 
+<pre>
+jupyter notebook
+</pre>
 
