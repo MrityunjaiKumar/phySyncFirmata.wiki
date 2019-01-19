@@ -28,3 +28,20 @@ source PhySyncEnv/bin/activate
 jupyter notebook
 </pre>
 
+# windows user
+
+* Delete the PhySyncEnv folder
+
+thereafter  do the following
+
+<pre>
+virtualenv PhySyncEnv
+
+source PhySyncEnv/bin/activate
+
+
+pip install ipykernel
+
+
+python -m ipykernel install --user --name=PhySyncEnv
+</pre>
