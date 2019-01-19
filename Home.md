@@ -1,9 +1,10 @@
 Welcome to the PhySyncFirmata wiki!
 
-git clone the environment 
-
+To git clone the environment use following command
+<pre>
 git clone https://github.com/cedt/PhySyncBridge.git 
 
+</pre>
 
 TO install the library use use this command
 
