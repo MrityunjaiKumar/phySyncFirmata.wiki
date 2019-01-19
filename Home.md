@@ -6,9 +6,6 @@ git clone https://github.com/cedt/PhySyncBridge.git
 
 </pre>
 
-TO install the library use use this command
-
- <pre> pip install phySyncFirmata</pre>
 
 Only First time <pre>
 virtualenv PhySyncEnv
@@ -26,3 +23,8 @@ There after
 source PhySyncEnv/bin/activate
 
 </pre>
+
+
+TO install the library explicitely use use this command
+
+ <pre> pip install phySyncFirmata</pre>
