@@ -7,8 +7,8 @@ git clone https://github.com/cedt/PhySyncBridge.git
 </pre>
 
 
-Only First time <pre>
-go to the folder
+First time user, go to the folder and initiate following command<pre>
+
 source PhySyncEnv/bin/activate
 
 
