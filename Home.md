@@ -36,7 +36,7 @@ jupyter notebook
 
 # Windows user
 ## Perquisite software/packages needed
-* **Python3**
+* **[Python3](https://www.python.org/downloads/)**
 * **virtualenv** - pip3 install virtualenv
 * **[git](https://git-scm.com/)**
   
