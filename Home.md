@@ -3,7 +3,7 @@ Welcome to the PhySyncFirmata wiki!
 # Linux User
 
 ## Perquisite software/packages needed
-* **Python3**
+* **Python**
 * **virtualenv**
 * **git-core**  
  
@@ -18,10 +18,10 @@ git clone https://github.com/cedt/PhySyncBridge.git
 pip3 install virtualenv
 
 source PhySyncEnv/bin/activate
-pip3 install ipykernel
+pip install ipykernel
 python -m ipykernel install --user --name=PhySyncEnv
 
-pip3 install jupyter
+pip install jupyter
 </pre>
 **Returning user**
 <pre>
