@@ -37,8 +37,8 @@ jupyter notebook
 # Windows user
 ## Perquisite software/packages needed
 * **Python3**
-* **virtualenv**
-* **git-core**
+* **virtualenv** - pip3 install virtualenv
+* **![git](https://git-scm.com/)**
   
 ## To git clone the environment use following command
 <pre>
