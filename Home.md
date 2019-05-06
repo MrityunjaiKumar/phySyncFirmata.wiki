@@ -41,3 +41,9 @@ pip3 install jupyter
 
 python -m ipykernel install --user --name=PhySyncEnv
 </pre>
+
+**Returning user**
+<pre>
+source PhySyncEnvWinPy3/Scripts/activate
+</pre>
+
