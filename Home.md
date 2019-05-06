@@ -7,7 +7,7 @@ git clone https://github.com/cedt/PhySyncBridge.git
 </pre>
 
 
-*First time user*, go to the folder and initiate following command<pre>
+**First time user**, go to the folder and initiate following command<pre>
 pip3 install virtualenv
 
 source PhySyncEnv/bin/activate
@@ -16,7 +16,7 @@ python -m ipykernel install --user --name=PhySyncEnv
 
 pip3 install jupyter
 </pre>
-*Returning user*
+**Returning user**
 <pre>
 source PhySyncEnv/bin/activate
 
@@ -29,7 +29,7 @@ jupyter notebook
 
 # windows user
 
-*First time user*, go to the folder and initiate following command
+**First time user**, go to the folder and initiate following command
 <pre>
 virtualenv PhySyncEnvWinPy3
 
