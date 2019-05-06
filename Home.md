@@ -1,6 +1,13 @@
 Welcome to the PhySyncFirmata wiki!
 
-To git clone the environment use following command
+# Linux User
+
+## Perquisite software/packages needed
+* **Python3**
+* **virtualenv**
+* **git-core**  
+ 
+## To git clone the environment use following command
 <pre>
 git clone https://github.com/cedt/PhySyncBridge.git 
 
@@ -22,12 +29,17 @@ source PhySyncEnv/bin/activate
 
 </pre>
 
-# To run jupyter 
+### To run jupyter 
 <pre>
 jupyter notebook
 </pre>
 
 # windows user
+To git clone the environment use following command
+<pre>
+git clone https://github.com/cedt/PhySyncBridge.git 
+
+</pre>
 
 **First time user**, go to the folder and initiate following command
 <pre>
@@ -47,3 +59,7 @@ python -m ipykernel install --user --name=PhySyncEnv
 source PhySyncEnvWinPy3/Scripts/activate
 </pre>
 
+### To run jupyter 
+<pre>
+jupyter notebook
+</pre>
