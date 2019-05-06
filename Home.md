@@ -34,8 +34,13 @@ source PhySyncEnv/bin/activate
 jupyter notebook
 </pre>
 
-# windows user
-To git clone the environment use following command
+# Windows user
+## Perquisite software/packages needed
+* **Python3**
+* **virtualenv**
+* **git-core**
+  
+## To git clone the environment use following command
 <pre>
 git clone https://github.com/cedt/PhySyncBridge.git 
 
