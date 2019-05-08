@@ -7,6 +7,8 @@ Welcome to the PhySyncFirmata wiki!
 * **virtualenv**
 * **git-core**  
 
+## Video tutorial for steps
+
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/CIAQGnMN_Fk/0.jpg)](https://www.youtube.com/watch?v=CIAQGnMN_Fk "Video Title")
 
 ## To git clone the environment use following command
