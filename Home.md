@@ -6,7 +6,9 @@ Welcome to the PhySyncFirmata wiki!
 * **Python**
 * **virtualenv**
 * **git-core**  
- 
+
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/CIAQGnMN_Fk/0.jpg)](https://www.youtube.com/watch?v=CIAQGnMN_Fk "Video Title")
+
 ## To git clone the environment use following command
 <pre>
 git clone https://github.com/cedt/PhySyncBridge.git 
