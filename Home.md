@@ -5,7 +5,7 @@ Welcome to the PhySyncFirmata wiki!
 ## Perquisite software/packages needed
 * **Python**
 * **virtualenv**
-* **git-core**  
+* **git-core**  -> sudo apt-get install git-core 
 
 ## Video tutorial for steps
 
